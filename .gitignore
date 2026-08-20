@@ -1,0 +1,36 @@
+﻿# === Trae / IDE 工作区 ===
+.trae/
+.vscode/
+.idea/
+*.swp
+*~
+
+# === 操作系统 ===
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# === 日志与临时文件 ===
+*.log
+*.tmp
+*.bak
+.cache/
+
+# === Node.js 前端工程 ===
+node_modules/
+dist/
+build/
+.npm
+.yarn
+.pnpm-store/
+
+# === Python 后端工程 ===
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# === 题目压缩包（二进制分发介质，解压后不再入库） ===
+*.zip
