@@ -1,4 +1,4 @@
-﻿# === Trae / IDE 工作区 ===
+# === Trae / IDE 工作区 ===
 .trae/
 .vscode/
 .idea/
@@ -31,6 +31,3 @@ __pycache__/
 .venv/
 venv/
 env/
-
-# === 题目压缩包（二进制分发介质，解压后不再入库） ===
-*.zip
